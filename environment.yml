@@ -27,6 +27,7 @@ dependencies:
   - pyarrow=19.0.1
   - python-dotenv=1.0.1
   - networkx=3.4.2
+  - google-generativeai=0.7.2
   - pip:
     - openapi-generator-cli[jdk4py]==7.11.0.post0
     - pyre-check==0.9.23

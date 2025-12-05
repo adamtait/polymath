@@ -8,6 +8,9 @@
 
 script_dir=$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )
 
+# Update Conda environment
+conda env update --file $script_dir/../environment.yml --prune
+
 
 # Generate OpenAI API
 pushd $script_dir/..

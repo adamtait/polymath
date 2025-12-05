@@ -6,6 +6,7 @@
 
 from inference.chat_completion import ChatCompletion
 from inference.dummy_chat_completion import DummyChatCompletion
+from inference.gemini import GeminiChatCompletion
 from logger.logger_factory import LoggerFactory
 from plugin.plugin_loader import PluginLoader
 
@@ -49,6 +50,12 @@ def create_chat_completion(
             model_name,
             DEFAULT_MAX_GEN_TOKENS,
             DEFAULT_MAX_TOKENS,
+            DEFAULT_TEMPERATURE,
+        )
+
+    if "gemini-" in model_name:
+        return GeminiChatCompletion(
+            model_name,
             DEFAULT_TEMPERATURE,
         )
 
